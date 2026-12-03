@@ -11,7 +11,8 @@
 <br>
 
 - Just a guy curious about tech, how machine and software work, striving to learn it bit by bit each day.
--Lets connect
+
+## Lets connect
 
 <p>
   <a href="https://www.linkedin.com/in/gabriel-wabuge-a46401247/">
